@@ -58,3 +58,7 @@ webtekadmin@farmproduz.com [~/webtekmasters.git/hooks]# chmod +x post-receive
 webtekadmin@farmproduz.com [~/webtekmasters.git/hooks]# exit
 logout
 Connection to webtek-masters.com closed.
+
+To delete a .git,: 
+
+rm -rf .git
