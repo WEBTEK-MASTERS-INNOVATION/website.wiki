@@ -48,3 +48,13 @@ Now you can simply:
 
 git push hostgator master
 Done.
+
+
+NOTE:::
+
+webtekadmin@farmproduz.com [~]# cd webtekmasters.git
+webtekadmin@farmproduz.com [~/webtekmasters.git]# cd hooks
+webtekadmin@farmproduz.com [~/webtekmasters.git/hooks]# chmod +x post-receive
+webtekadmin@farmproduz.com [~/webtekmasters.git/hooks]# exit
+logout
+Connection to webtek-masters.com closed.
